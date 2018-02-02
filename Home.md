@@ -26,8 +26,6 @@ https://github.com/tensorflow/tensorboard/issues/684
 
 https://github.com/dmlc/tensorboard/issues/50
 
-conflicts:
-
 https://github.com/conda-forge/staged-recipes/pull/4778
 
 https://github.com/lanpa/tensorboard-pytorch/issues/72
