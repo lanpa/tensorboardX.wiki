@@ -34,6 +34,8 @@ https://github.com/lanpa/tensorboard-pytorch/issues/72
 
 The value might be too concentrated to plot correctly.
 
+You can try different binning method: `writer.add_histogram(name, param, n_iter, bins='doane')`
+
 https://github.com/lanpa/tensorboard-pytorch/issues/56
 
 https://github.com/lanpa/tensorboard-pytorch/issues/42
