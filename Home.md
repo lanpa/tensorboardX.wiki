@@ -18,7 +18,7 @@ At first, the package was named tensorboard, and soon there are issues about nam
 
 When you `pip install tensorflow[-gpu]`, you also get an official tensorboard called tensorflow-tensorboard. But if you later `pip install tensorboard` you end up with an unofficial tensorboard that overwrites the official one if you already have Tensorflow installed.
 
-The unofficial `tensorboard` aims to provide a standalone package that is independent of tensorflow. And they registered `tensorboard` in PyPI before google's tensorboard team. That's how `tensorflow-tensorboard` comes from. `tensorboardX` is a pure package aiming at the logging part. The resulting log file should work with either tensorboard mentioned above. Of course, you will need the official one for newer features such as the precision-recall curve.
+~~The unofficial `tensorboard` aims to provide a standalone package that is independent of tensorflow. And they registered `tensorboard` in PyPI before google's tensorboard team.~~ (`pip install tensorboard` now installs official tensorboard) That's how `tensorflow-tensorboard` comes from. `tensorboardX` is a pure package aiming at the logging part. The resulting log file should work with either tensorboard mentioned above. Of course, you will need the official one for newer features such as the precision-recall curve.
 
 read more:
 
