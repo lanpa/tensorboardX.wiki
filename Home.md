@@ -32,13 +32,7 @@ https://github.com/lanpa/tensorboard-pytorch/issues/72
 
 ### `add_histogram()` shows strange results?
 
-The value might be too concentrated to plot correctly.
-
-You can try different binning method: `writer.add_histogram(name, param, n_iter, bins='doane')`
-
-https://github.com/lanpa/tensorboard-pytorch/issues/56
-
-https://github.com/lanpa/tensorboard-pytorch/issues/42
+Should be fixed in 85a3c8, please `pip install git+https://github.com/lanpa/tensorboard-pytorch` and try again.
 
 
 ### I can not import!
