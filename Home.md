@@ -5,7 +5,11 @@ You might want to update the package if there is any unexpected behavior.
 
 `pip uninstall tensorboard-pytorch tensorboardX`
 
-`pip install tensoarboardX --upgrade`
+`pip install tensorboardX --upgrade`
+
+Install the newest version from source:
+
+`git clone https://github.com/lanpa/tensorboardX && cd tensorboardX && python setup.py install`
 
 # FAQ
 
@@ -32,7 +36,7 @@ https://github.com/lanpa/tensorboard-pytorch/issues/72
 
 ### `add_histogram()` shows strange results?
 
-Should be fixed in 85a3c8, please `pip install git+https://github.com/lanpa/tensorboard-pytorch` and try again.
+~~Should be fixed in 85a3c8, please `pip install git+https://github.com/lanpa/tensorboard-pytorch` and try again.~~
 
 
 ### I can not import!
